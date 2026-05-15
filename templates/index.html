@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy | AI Learning Roadmaps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <main class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="icon">✨</span>
+                <h1>Study Buddy</h1>
+            </div>
+            <p class="subtitle">Turn your goals into actionable learning paths.</p>
+        </header>
+
+        <section class="input-section">
+            <form id="roadmapForm">
+                <div class="input-group">
+                    <input type="text" id="goalInput" placeholder="What do you want to learn today? (e.g., 'Master Python', 'Learn Guitar')" required autocomplete="off">
+                    <button type="submit" id="generateBtn">
+                        <span class="btn-text">Generate Roadmap</span>
+                        <div class="loader hidden"></div>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="roadmapContainer" class="roadmap-container hidden">
+            <!-- Roadmap content will be injected here -->
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
